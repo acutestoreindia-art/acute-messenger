@@ -1,18 +1,18 @@
 {
   "name": "acute-bulk-messenger",
-  "version": "1.0.0",
-  "private": true,
   "type": "module",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
   "dependencies": {
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "lucide-react": "^0.263.1",
     "xlsx": "^0.18.5"
-  },
-  "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^4.0.0",
